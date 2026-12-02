@@ -54,6 +54,11 @@ The main experiments therefore contain 5,600 task-level runs, including the 300
 shadow trajectories. All current task results use InterCode NL2Bash. Transfer to
 a pinned second benchmark remains future work.
 
+Here, success means that the task evaluator accepts the final environment state;
+it does not require the agent's command string to match a reference command.
+Energy was not measured at the policy level, so the reported efficiency results
+cover wall time, tokens, and model calls.
+
 ## Start Here
 
 - [Study overview](docs/STUDY_OVERVIEW.md): research question, method,
