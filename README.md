@@ -2,6 +2,9 @@
 
 **Residual-Guided Model Selection for Terminal-Based Coding Agents**
 
+> **Paper update:** Our long paper has been submitted to the AAAI 2027 Agentic
+> Software Engineering (Agentic SE) track and is currently under review.
+
 This repository is the `v0.1.0` workshop artifact release. It contains the
 implementation, frozen configurations, compact result evidence, and
 reproducibility records for the completed InterCode NL2Bash study.
