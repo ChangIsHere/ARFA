@@ -2,6 +2,9 @@
 
 **Residual-Guided Model Selection for Terminal-Based Coding Agents**
 
+> **Paper update:** Our long paper has been submitted to the AAAI 2027 Agentic
+> Software Engineering (Agentic SE) track and is currently under review.
+
 This repository is the `v0.1.0` workshop artifact release. It contains the
 implementation, frozen configurations, compact result evidence, and
 reproducibility records for the completed InterCode NL2Bash study.
@@ -53,6 +56,11 @@ model produced more steps, repeated actions, or parse failures.
 The main experiments therefore contain 5,600 task-level runs, including the 300
 shadow trajectories. All current task results use InterCode NL2Bash. Transfer to
 a pinned second benchmark remains future work.
+
+Here, success means that the task evaluator accepts the final environment state;
+it does not require the agent's command string to match a reference command.
+Energy was not measured at the policy level, so the reported efficiency results
+cover wall time, tokens, and model calls.
 
 ## Start Here
 
