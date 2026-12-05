@@ -122,6 +122,7 @@ class ResidualRouter:
             if consecutive_fast_calls >= self.max_consecutive_fast_calls:
                 return RoutingDecision(self.policy, "slow", None, self.fast_call_budget, "fast_call_limit")
             if self.policy == "random_budget":
+                # Hashing task and step IDs makes the random baseline reproducible.
                 key = f"{self.random_seed}:{task_id}:{step_id}".encode("utf-8")
                 draw = int.from_bytes(hashlib.sha256(key).digest()[:8], "big") / 2**64
                 use_fast = draw < min(1.0, 2.0 * self.fast_call_budget)
