@@ -91,6 +91,7 @@ class ResidualRouter:
             role = "fast" if step_id % 2 == 1 else "slow"
             return RoutingDecision(self.policy, role, None, None, "alternating_fixed_switch")
 
+        # Adaptive policies fall back to slow when a model response cannot be parsed.
         if parse_error:
             return RoutingDecision(self.policy, "slow", residual, self.residual_threshold, "model_response_parse_error")
         if exit_code is None:
